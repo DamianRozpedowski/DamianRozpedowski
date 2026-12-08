@@ -1,4 +1,4 @@
-# Hi, I'm Damian 👋
+# Hi, I'm Damian
 
 Computer Science graduate from **CUNY Queens College**.
 
