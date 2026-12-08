@@ -5,7 +5,7 @@ Computer Science graduate from **CUNY Queens College**.
 - 💼 Former **Software Engineering Intern** at **Unadat**
 - 📱 **CodePath**: iOS Development & Software Engineering
 - 🎓 **EverUp** Software Engineering Micro-Credential
-- 📊 **Google Data Analytics** Professional Certificate
+- 📊 **Google Data Analytics/IT Support** Professional Certificate
 
 <p align="left">
   <a href="https://www.linkedin.com/in/damianroz/">
