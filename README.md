@@ -2,7 +2,7 @@
 
 Computer Science graduate from **CUNY Queens College**.
 
-- 💼 Former **Software Engineering Intern** at **Unadat** (full-stack: PHP, JavaScript, SQL, Google Cloud)
+- 💼 Former **Software Engineering Intern** at **Unadat**
 - 📱 **CodePath**: iOS Development & Software Engineering
 - 🎓 **EverUp** Software Engineering Micro-Credential
 - 📊 **Google Data Analytics** Professional Certificate
