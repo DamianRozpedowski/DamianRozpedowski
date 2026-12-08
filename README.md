@@ -11,7 +11,4 @@ Computer Science graduate from **CUNY Queens College**.
   <a href="https://www.linkedin.com/in/damianroz/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://damianrozpedowski.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/>
-  </a>
 </p>
